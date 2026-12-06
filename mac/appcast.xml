@@ -3,12 +3,12 @@
   <channel>
     <title>Front Row for Mac</title>
     <item>
-      <title>Version 1.17.1</title>
-      <pubDate>Sat, 05 Dec 2026 21:16:53 +0000</pubDate>
-      <sparkle:version>74</sparkle:version>
-      <sparkle:shortVersionString>1.17.1</sparkle:shortVersionString>
+      <title>Version 1.18.0</title>
+      <pubDate>Sun, 06 Dec 2026 00:18:49 +0000</pubDate>
+      <sparkle:version>75</sparkle:version>
+      <sparkle:shortVersionString>1.18.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/sparkserian/frontrow-releases/releases/download/mac-v1.17.1/Front-Row-1.17.1-mac.zip" type="application/octet-stream" sparkle:edSignature="NSnNhcW8IBq9h2opfRAOfIQeyrrCbwrsObWmfS4+nUDDUXkKp5DtaOWE/Q6xpYiwRV5mynZgP6vBhvgsrCJmAA==" length="56842171" />
+      <enclosure url="https://github.com/sparkserian/frontrow-releases/releases/download/mac-v1.18.0/Front-Row-1.18.0-mac.zip" type="application/octet-stream" sparkle:edSignature="887YsvLDltTIWRpGsOpeiK23FSYazizVwUzPAII3CZLgPZ+VTewyRqggGmvRUDrnkWptPkZrJ9eoNQLH6TXOAg==" length="56927014" />
     </item>
   </channel>
 </rss>
